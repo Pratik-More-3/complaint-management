@@ -1,0 +1,62 @@
+
+body {
+    background-color: #f3f6fb;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: #172b4d;
+    color: white;
+    padding: 20px;
+}
+
+.menu {
+    padding: 12px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.menu:hover,
+.menu.active {
+    background: #0d6efd;
+}
+
+.summary-card {
+    padding: 25px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.summary-card h2 {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.search-box {
+    width: 250px;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+.form-control,
+.form-select {
+    padding: 10px;
+}
+
+.{
+    color: #0d6efd;
+    font-size: 40px;
+}
+

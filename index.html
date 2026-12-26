@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./assets/logo.png">
+    <title>Complaint Management System</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+
+
+            <div class="col-md-12 p-4">
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                        <h2>Complaint Management</h2>
+                        <p class="text-muted">Manage customer complaints efficiently</p>
+                    </div>
+                   
+                </div>
+
+                <div class="row mb-4">
+                    <div class="col-md-4">
+                        <div class="card summary-card">
+                            <h6>Total Complaints</h6>
+                            <h2 id="totalComplaints">0</h2>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card summary-card">
+                            <h6>Pending</h6>
+                            <h2 id="pendingComplaints">0</h2>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card summary-card">
+                            <h6>Resolved</h6>
+                            <h2 id="resolvedComplaints">0</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-4 mb-4" id="complaintFormSection">
+                    <h4 id="formTitle">Add New Complaint</h4>
+
+                    <form id="complaintForm">
+                        <input type="hidden" id="complaintId">
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Customer Name</label>
+                                <input type="text" class="form-control" id="customerName"
+                                    placeholder="Enter customer name" required>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject"
+                                    placeholder="Enter complaint subject" required>
+                            </div>
+
+                            <div class="col-md-12 mb-3">
+                                <label class="form-label">Description</label>
+                                <textarea class="form-control" id="description" rows="3"
+                                    placeholder="Enter complaint description" required></textarea>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Priority</label>
+                                <select class="form-select" id="priority" required>
+                                    <option value="">Select Priority</option>
+                                    <option value="Low">Low</option>
+                                    <option value="Medium">Medium</option>
+                                    <option value="High">High</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Status</label>
+                                <select class="form-select" id="status">
+                                    <option value="Pending">Pending</option>
+                                    <option value="Resolved">Resolved</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-success" id="submitBtn">
+                            Add Complaint
+                        </button>
+
+                        <button type="reset" class="btn btn-secondary">
+                            Reset
+                        </button>
+                    </form>
+                </div>
+
+               
+
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Complaint ID</th>
+                                    <th>Customer Name</th>
+                                    <th>Subject</th>
+                                    <th>Description</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="complaintTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
